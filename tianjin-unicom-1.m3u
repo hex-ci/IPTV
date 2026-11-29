@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="http://e.erw.cc/e.xml.gz"
+#EXTM3U url-tvg="https://ghfast.top/https://raw.githubusercontent.com/kuke31/xmlgz/main/all.xml.gz"
 #EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://gitee.com/chilinha/mytv/raw/master/logos/tianjin.png" group-title="天津频道",天津卫视
 http://192.168.68.8:5140/rtp/225.1.1.111:5002
 #EXTINF:-1 tvg-name="天津新闻" tvg-logo="https://gitee.com/chilinha/mytv/raw/master/logos/tianjin1.png" group-title="天津频道",天津新闻
